@@ -126,6 +126,7 @@ def scan_and_save():
 try:
     print(f"数据将实时保存至: {DATA_FILE}")
     while True:
+        frame_start = time.perf_counter()
         data = scan_and_save()
 
         # 更新图像
@@ -137,7 +138,9 @@ try:
         fig.canvas.draw_idle()
         fig.canvas.flush_events()
         # 移除控制台繁琐打印，改为极简显示
-        print(f"FPS: {1 / (time.time() - time.time()):.1f} | Peak: {v_max:.2e} A", end='\r')
+        frame_duration = time.perf_counter() - frame_start
+        if frame_duration > 0:
+            print(f"FPS: {1 / frame_duration:.1f} | Peak: {v_max:.2e} A", end='\r')
 
 except KeyboardInterrupt:
     print("\n采集已停止")

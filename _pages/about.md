@@ -1,33 +1,24 @@
 ---
 permalink: /
-title: "Personal Statement"
+title: "About"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Hanzhe Shi<br>
-Master<br>
-Key Laboratory of Functional Polymer Materials, Ministry of Education<br>
-College of Chemistry<br>
-Nankai University
+I am a master's student in chemistry at Nankai University, where I work in the Key Laboratory of Functional Polymer Materials, Ministry of Education. My research focuses on near-infrared organic photodetectors, electrochromic devices for adaptive sensing, and automated optoelectronic measurements. I am seeking PhD opportunities starting in Fall 2027.
 
-
-I am a Master's student at Nankai University's School of Chemistry, specializing in organic optoelectronics with a focus on device engineering. I am currently preparing for my PhD applications and seeking opportunities starting in Fall 2027.
+See my [publications](/publications/), [projects and hardware](/portfolio/), and [CV](/cv/).
 
 
 
 Education
 ======
 * **M.S. in Chemistry**  
-* Nankai University, Tianjin, China
-  * *School of chemistry*
-  * *Sept 2024 – Present (Expected Jun 2027)*
+  Nankai University, Tianjin, China · Sep 2024–present (expected Jun 2027)
 * **B.E. in Polymer Materials and Engineering (Honors Degree)**  
-* Dalian Polytechnic University, Dalian, China
-  * *School of Textile and Material Engineering*
-  * *Oct 2020 – Jun 2024*
+  Dalian Polytechnic University, Dalian, China · 2020–2024
 
 
 Research & Engineering Experience
@@ -85,5 +76,5 @@ Due to laboratory non-disclosure agreements (NDA) regarding unpublished research
 
 About This Website
 ------
-This academic portfolio was independently built and deployed by myself, utilizing the open-source project hosted on GitHub Pages. AI tools were reasonably utilized as coding and linguistic assistants to refine the presentation of my research.
+I built this portfolio with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template and host it on GitHub Pages. I used AI tools to assist with coding and editing.
 

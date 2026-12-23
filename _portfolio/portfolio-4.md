@@ -1,11 +1,12 @@
 ---
-title: "Multi-mode adaptive detector（Nearing completion）"
-excerpt: "Current Work: Adaptive Detector Functionality Demonstration<br/><img src='/images/SELF-ADAPTATION2.png'>"
+title: "Electrochromic–Organic Photodetector for Adaptive Sensing"
+excerpt: "A voltage-tunable electrochromic device coupled with a near-infrared organic photodetector.<br/><img src='/images/SELF-ADAPTATION2.png' alt='Electrochromic–photodetector project illustration'>"
 collection: portfolio
 ---
 
 
 
 ## Project Overview
-This research focuses on near-infrared organic photodetectors (NIR OPDs) and organic electrochromic (EC) devices. An adaptive photodetector resistant to glare interference was developed by integrating a NIR OPD with a voltage-tunable EC device, thereby mimicking the light-adaptation behavior of human vision. A manuscript based on this work is currently in preparation and is expected to be completed by October.
-<br/><img src='/images/vidio.gif'>
+This project integrates a voltage-tunable organic electrochromic device with a near-infrared organic photodetector. The electrochromic device modulates the light reaching the detector, inspired by visual adaptation. The [publications page](/publications/) lists the current manuscript status.
+
+<img src='/images/vidio.gif' alt='Adaptive photodetector demonstration'>

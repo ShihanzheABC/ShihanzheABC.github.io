@@ -5,26 +5,24 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
 ---
 
 {% include base_path %}
 
 Education
 ======
-* M.S. Sep. 2024 -Present， Nankai University， Tianjin， PRC    
-  Master of Science in Chemistry    
-  Relevant Courses：    
-Computer Applications in Chemistry，Characterization Methods in Polymer Science，Advanced Organic Chemistry，Modern Polymer Chemistry    
-* B.S. Sep. 2020 - Jun. 2024， Dalian Polytechnic University， Dalian， PRC    
-  Bachelor of Polymer Materials and Engineering    
-  Relevant Courses：  
-Polymer Chemistry， Polymer Physics， Polymer Processing and Engineering， Organic Chemistry Physical Chemistry， Inorganic Chemistry
+* **M.S. in Chemistry**, Nankai University, Tianjin, China · Sep 2024–present (expected Jun 2027)<br>
+  Selected coursework includes Computer Applications in Chemistry, Characterization Methods in Polymer Science, Advanced Organic Chemistry, and Modern Polymer Chemistry.
+* **B.E. in Polymer Materials and Engineering (Honors Degree)**, Dalian Polytechnic University, Dalian, China · 2020–2024<br>
+  Selected coursework includes Polymer Chemistry, Polymer Physics, Polymer Processing and Engineering, Organic Chemistry, Physical Chemistry, and Inorganic Chemistry.
 
 
 Skills
 ======
 * Laboratory & Fabrication<br>
-Device Engineering & Characterization: Proficient in VTE, Spin-coating, and “advanced materials processing (including DIW 3D printing of functional hydrogels). Expert in AFM, UV-Vis-NIR, EQE, and semiconductor parameter analysis.    
+Experience with vacuum thermal evaporation, spin coating, and direct ink writing of functional hydrogels. Characterization methods include AFM, UV–vis–NIR spectroscopy, external quantum efficiency, and semiconductor parameter analysis.
  
 * Automation & Computation<br>
 Advanced proficiency in Python & C++ for instrument control (e.g., Keithley 2400) and automated data acquisition. Experienced in Arduino for designing bespoke sensor platforms and hardware-level system integration.    

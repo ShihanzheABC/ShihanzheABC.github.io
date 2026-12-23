@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Shihanzhe | Academic Portfolio"
+title                    : "Hanzhe Shi | Academic Portfolio"
 title_separator          : "-"
-name                     : &name "Shihanzhe"
+name                     : &name "Hanzhe Shi"
 description              : &description "Academic portfolio showcasing research in organic optoelectronics, device engineering, and hardware automation."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://ShihanzheABC.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,9 +24,9 @@ repository               : "ShihanzheABC/ShihanzheABC.github.io"
 author:
   # Biographic information
   avatar           : "证件照.jpg"
-  name             : "Shihanzhe"
+  name             : "Hanzhe Shi"
   pronouns         : # example: "she/her"  
-  bio              : "Master's student focusing on organic photodetectors, device fabrication, and instrumentation control."
+  bio              : "Chemistry master's student studying near-infrared organic photodetectors, electrochromic devices, and automated optoelectronic measurements."
   location         : "Tianjin, China"
   employer         : "Nankai University"
   uri              : # URL
@@ -38,10 +38,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -74,7 +74,7 @@ author:
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : "@ShihanzheOPD" # Username for X / Twitter
+  twitter          : "ShihanzheOPD" # Username for X / Twitter
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
@@ -171,6 +171,21 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - _pages/archive-layout-with-content.md
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _posts
+  - files/bibtex1.bib
+  - files/paper*.pdf
+  - files/slides*.pdf
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
@@ -220,16 +235,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
