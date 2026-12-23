@@ -8,7 +8,7 @@ author_profile: true
 
 ## First-Authored Publications
 
-1. **Shi, H.**, et al. "Anti-glare spectrally adaptive Photodetector." *(In Preparation)*.
+1. **Shi, H.**, et al. "Bioinspired Organic Spectral Vision with Broadband and Intensity Self-Adaptation." *(Manuscript submitted to ACS Nano)*.
 2. **Shi, H.**, et al. "Angle-sensitive near infrared organic photodetectors." *(In Preparation)*.
 
 
